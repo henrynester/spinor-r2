@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "hnlib")(type "KiCad")(uri "${KIPRJMOD}/hnlib/hnlib.pretty")(options "")(descr ""))
+)

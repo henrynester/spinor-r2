@@ -1,0 +1,65 @@
+[
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib.pyplot",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "matplotlib.pyplot",
+        "description": "matplotlib.pyplot",
+        "detail": "matplotlib.pyplot",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "lines",
+        "kind": 5,
+        "importPath": "src.test.format",
+        "description": "src.test.format",
+        "peekOfCode": "lines = sys.stdin.read().splitlines()\nfor line in lines:\n    line = line.lstrip().rstrip('\\n').rstrip(';')\n    if len(line) > 0:\n        type, name=line.split()\n        out = f'X({name}, {type}) \\\\'\n        print(out)",
+        "detail": "src.test.format",
+        "documentation": {}
+    },
+    {
+        "label": "plot",
+        "kind": 2,
+        "importPath": "sim_plot",
+        "description": "sim_plot",
+        "peekOfCode": "def plot(fname, cols):\n    df = pd.read_csv(f'sim-results/{fname}.csv')\n    # for col in df.columns:\n    #     print(col)\n    dt = 25e-6\n    ts = np.arange(0, len(df)) * dt\n    fig, ax = plt.subplots()\n    fig.set_size_inches(6,4)\n    ax.set_title(fname)\n    ax.set_xlabel('t (s)')",
+        "detail": "sim_plot",
+        "documentation": {}
+    },
+    {
+        "label": "code",
+        "kind": 5,
+        "importPath": "struct2xmacro",
+        "description": "struct2xmacro",
+        "peekOfCode": "code = '''\n  double t;\n  double position;\n  double velocity;\n  double torque_em;\n  double torque_ext;\n  double torque_net;\n  double rotor_position;\n  double rotor_velocity;\n  double phase;",
+        "detail": "struct2xmacro",
+        "documentation": {}
+    }
+]

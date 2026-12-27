@@ -1,0 +1,46 @@
+cmake_minimum_required(VERSION 3.15 FATAL_ERROR)
+set(CMAKE_TOOLCHAIN_FILE cmake/toolchain-arm-none-eabi-gcc.cmake)
+
+# Debug or Release
+# set(CMAKE_BUILD_TYPE Release)
+
+project(spinor VERSION 2.0 LANGUAGES CXX C ASM)
+
+# compile_commands.json exported for clangd LSP
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
+include(cmake/stm32g474.cmake)
+
+add_executable(spinor src/main.cpp)
+set_property(TARGET spinor PROPERTY CXX_STANDARD 20)
+
+stm32_add_linker_script(spinor PRIVATE src/stm32g474cet6.ld)
+
+# add makefile targets for flashing, debugging
+stm32_add_flash_targets(spinor)
+stm32_add_gdb_server_targets(spinor)
+stm32_add_gdb_client_targets(spinor)
+
+#SeggerRTT for debugging over SWD
+include(FetchContent)
+FetchContent_Declare(
+    segger_rtt
+    GIT_REPOSITORY https://github.com/SEGGERMicro/RTT.git
+    GIT_TAG main
+)
+FetchContent_MakeAvailable(segger_rtt)
+
+add_library(segger_rtt STATIC
+    ${segger_rtt_SOURCE_DIR}/RTT/SEGGER_RTT.c
+    ${segger_rtt_SOURCE_DIR}/RTT/SEGGER_RTT_printf.c
+)
+
+target_include_directories(segger_rtt PUBLIC 
+    ${segger_rtt_SOURCE_DIR}/RTT
+    src/
+)
+
+target_compile_options(segger_rtt PRIVATE ${COMPILE_OPTIONS})
+target_link_options(segger_rtt PRIVATE ${COMPILE_OPTIONS})
+
+target_link_libraries(spinor stm32g474 segger_rtt)

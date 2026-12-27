@@ -1,0 +1,5 @@
+add_test([=[MathsTest.SmallNumberAdd]=]  /home/henry/Documents/robotics/spinor/fw2/spinor-test [==[--gtest_filter=MathsTest.SmallNumberAdd]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[MathsTest.SmallNumberAdd]=]  PROPERTIES WORKING_DIRECTORY /home/henry/Documents/robotics/spinor/fw2/build/debug/test SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[FocSitl.VoltageAbc]=]  /home/henry/Documents/robotics/spinor/fw2/spinor-test [==[--gtest_filter=FocSitl.VoltageAbc]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[FocSitl.VoltageAbc]=]  PROPERTIES WORKING_DIRECTORY /home/henry/Documents/robotics/spinor/fw2/build/debug/test SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  spinor-test_TESTS MathsTest.SmallNumberAdd FocSitl.VoltageAbc)

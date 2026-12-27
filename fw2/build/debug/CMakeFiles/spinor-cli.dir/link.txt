@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/spinor-cli.dir/link.d "CMakeFiles/spinor-cli.dir/src/main.cpp.o" "CMakeFiles/spinor-cli.dir/person.pb.cc.o" -o /home/henry/Documents/robotics/spinor/fw2/spinor-cli  libproto_messages.a /usr/lib/x86_64-linux-gnu/libprotobuf.so

@@ -1,0 +1,5 @@
+if(EXISTS "/home/henry/Documents/robotics/spinor/fw2/build/debug/test/spinor-test[1]_tests.cmake")
+  include("/home/henry/Documents/robotics/spinor/fw2/build/debug/test/spinor-test[1]_tests.cmake")
+else()
+  add_test(spinor-test_NOT_BUILT spinor-test_NOT_BUILT)
+endif()

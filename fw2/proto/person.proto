@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+package pb;
+
+message Person {
+    string first = 1;
+    string last = 2;
+    int32 age = 3;
+}

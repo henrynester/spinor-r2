@@ -603,7 +603,7 @@
       "plot": "plots/",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "spinor-r2a.step",
       "svg": "",
       "vrml": ""
     },

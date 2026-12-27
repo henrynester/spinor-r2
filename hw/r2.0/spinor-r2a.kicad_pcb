@@ -13114,7 +13114,7 @@
 		(path "/fc1e53d0-a8df-47e2-96b1-1922b9156006/c1f54ef1-037e-4ffe-b45b-a9939702d7ff")
 		(sheetname "/Power_Supply/")
 		(sheetfile "Power_Supply.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -3.57 5.15)
 			(end 5.15 5.15)
@@ -18664,7 +18664,7 @@
 		(path "/fc1e53d0-a8df-47e2-96b1-1922b9156006/7d305a91-cf22-4e64-9a83-8f9b50c1bbad")
 		(sheetname "/Power_Supply/")
 		(sheetfile "Power_Supply.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -3.57 5.15)
 			(end 5.15 5.15)
@@ -27655,7 +27655,7 @@
 		(path "/fc1e53d0-a8df-47e2-96b1-1922b9156006/a4804c56-79db-40e3-a247-3017e99a7d16")
 		(sheetname "/Power_Supply/")
 		(sheetfile "Power_Supply.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -3.57 5.15)
 			(end 5.15 5.15)
@@ -35526,7 +35526,7 @@
 		(path "/fc1e53d0-a8df-47e2-96b1-1922b9156006/118bf92e-cf03-4241-a0ee-6d34f5e375df")
 		(sheetname "/Power_Supply/")
 		(sheetfile "Power_Supply.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -0.711252 -0.91)
 			(end 0.711252 -0.91)
@@ -35744,7 +35744,7 @@
 		(path "/fc1e53d0-a8df-47e2-96b1-1922b9156006/ab82da6b-a427-4136-b9fa-7ef3420fcbaf")
 		(sheetname "/Power_Supply/")
 		(sheetfile "Power_Supply.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -0.711252 -0.91)
 			(end 0.711252 -0.91)
@@ -36427,7 +36427,7 @@
 		(path "/fc1e53d0-a8df-47e2-96b1-1922b9156006/0306ed79-ce8a-4d28-af2f-1451950d051e")
 		(sheetname "/Power_Supply/")
 		(sheetfile "Power_Supply.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -0.711252 -0.91)
 			(end 0.711252 -0.91)
@@ -37061,7 +37061,7 @@
 		(path "/fc1e53d0-a8df-47e2-96b1-1922b9156006/06cbb3a3-03fd-4a58-bb76-a8a55274804d")
 		(sheetname "/Power_Supply/")
 		(sheetfile "Power_Supply.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -0.711252 -0.91)
 			(end 0.711252 -0.91)
@@ -37279,7 +37279,7 @@
 		(path "/fc1e53d0-a8df-47e2-96b1-1922b9156006/e4f378d0-b989-46f3-8cbe-775ddda902ca")
 		(sheetname "/Power_Supply/")
 		(sheetfile "Power_Supply.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -0.711252 -0.91)
 			(end 0.711252 -0.91)
@@ -37497,7 +37497,7 @@
 		(path "/fc1e53d0-a8df-47e2-96b1-1922b9156006/b5c480fd-d568-4428-a3b6-768ad9da7cb5")
 		(sheetname "/Power_Supply/")
 		(sheetfile "Power_Supply.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -0.711252 -0.91)
 			(end 0.711252 -0.91)
@@ -37715,7 +37715,7 @@
 		(path "/fc1e53d0-a8df-47e2-96b1-1922b9156006/8e01a774-4d64-4c6e-ba27-e3b19d516212")
 		(sheetname "/Power_Supply/")
 		(sheetfile "Power_Supply.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -0.711252 -0.91)
 			(end 0.711252 -0.91)
@@ -37937,7 +37937,7 @@
 		(path "/fc1e53d0-a8df-47e2-96b1-1922b9156006/07493ff0-7c9b-4275-8d25-1c47de139f7e")
 		(sheetname "/Power_Supply/")
 		(sheetfile "Power_Supply.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -3.66 2.15)
 			(end 2.15 2.15)
@@ -38844,7 +38844,7 @@
 		(path "/fc1e53d0-a8df-47e2-96b1-1922b9156006/94eade06-8264-4a0f-b88d-4e99caa5bfa2")
 		(sheetname "/Power_Supply/")
 		(sheetfile "Power_Supply.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -0.711252 -0.91)
 			(end 0.711252 -0.91)
@@ -39062,7 +39062,7 @@
 		(path "/fc1e53d0-a8df-47e2-96b1-1922b9156006/f37d024e-bdf3-4352-9be9-e3449beeabe1")
 		(sheetname "/Power_Supply/")
 		(sheetfile "Power_Supply.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -0.711252 -0.91)
 			(end 0.711252 -0.91)
@@ -39280,7 +39280,7 @@
 		(path "/fc1e53d0-a8df-47e2-96b1-1922b9156006/2905ae32-7cee-42ff-af4b-da0b9cc583e0")
 		(sheetname "/Power_Supply/")
 		(sheetfile "Power_Supply.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -0.711252 -0.91)
 			(end 0.711252 -0.91)
@@ -39498,7 +39498,7 @@
 		(path "/fc1e53d0-a8df-47e2-96b1-1922b9156006/f382a99b-fc0f-47e3-bcf5-5223bff81cf5")
 		(sheetname "/Power_Supply/")
 		(sheetfile "Power_Supply.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -0.711252 -0.91)
 			(end 0.711252 -0.91)
@@ -39716,7 +39716,7 @@
 		(path "/fc1e53d0-a8df-47e2-96b1-1922b9156006/c74cac91-88a6-4d94-be7e-c88c2adba853")
 		(sheetname "/Power_Supply/")
 		(sheetfile "Power_Supply.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start -0.711252 -0.91)
 			(end 0.711252 -0.91)

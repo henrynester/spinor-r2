@@ -1,0 +1,2 @@
+/usr/bin/ar qc libproto_messages.a CMakeFiles/proto_messages.dir/person.pb.cc.o
+/usr/bin/ranlib libproto_messages.a

@@ -407,6 +407,132 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:NetTie_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "NT"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "NetTie_2"
+				(at 0 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Net tie, 2 pins"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "net tie short"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Net*Tie*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "NetTie_2_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NetTie_2_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:Q_NMOS_GDS"
 			(pin_names
 				(offset 0)
@@ -1038,9 +1164,32 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 88.9 46.99)
+		(end 209.55 138.43)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid ac754793-e2cd-477c-995f-e4fc71d24044)
+	)
+	(text "Sense amp input filter"
+		(exclude_from_sim no)
+		(at 176.276 122.174 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1df36f4a-0fdf-43d5-ace8-927539ac04bb")
+	)
 	(text "2mOhm * 20x diff amp gain, 3.3V ref for ADC max input -> max current is +/- 41.3A\n2mOhm * 20A ^ 2 = 0.8W"
 		(exclude_from_sim no)
-		(at 178.308 145.034 0)
+		(at 138.684 27.686 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1048,26 +1197,81 @@
 		)
 		(uuid "20eb72c6-9b95-4292-be69-7b02792a8305")
 	)
-	(text "MOSFET half-bridge"
+	(text "MOSFET Half-bridge"
 		(exclude_from_sim no)
-		(at 97.79 143.51 0)
+		(at 90.17 143.256 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left bottom)
+		)
+		(uuid "3db1467b-008b-4b7e-8685-a113cc5d3595")
+	)
+	(text "Gate drive\ncurrent limiting"
+		(exclude_from_sim no)
+		(at 104.902 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "306c29ba-1b8e-4307-b9ee-c80a5a7be255")
+		(uuid "4019b97c-d7bd-4732-9004-0166a02d06b7")
+	)
+	(text "Current sense\nshunt"
+		(exclude_from_sim no)
+		(at 149.606 124.968 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9369c706-e091-4dba-8a70-08624a732969")
+	)
+	(text "Gate clamp"
+		(exclude_from_sim no)
+		(at 118.872 122.428 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cbb7d1e0-3b4d-4cf7-a4ee-c0175a8a3624")
+	)
+	(text "Gate drive\ncurrent limiting"
+		(exclude_from_sim no)
+		(at 105.664 117.348 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d48a60d1-d4d7-4509-a789-c05e814e0cf5")
 	)
 	(text "Filter out HF no resistors allowed\n\nCommon Mode Filtering (Inputs): To manage high \\(dV/dt\\) transients on the FET source pin (which is shared with the current sensing pin), a capacitor can be placed between the SNx and SPx pins.\nSmart Gate Drive Impact: The DRV8353 features Smart Gate Drive (SGD) technology, which regulates MOSFET gate current. Because the SPx pin is used as the low-side source reference for the gate driver, adding series resistors on the input pins can affect the gate drive performance."
 		(exclude_from_sim no)
-		(at 190.754 136.398 0)
+		(at 151.13 19.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 		(uuid "f2945910-7f3f-4466-a911-eae6d7530dfd")
+	)
+	(text "Snubber cap"
+		(exclude_from_sim no)
+		(at 167.386 83.566 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f91335c4-9c5a-40b6-af93-801a660c5087")
 	)
 	(junction
 		(at 121.92 85.09)
@@ -1529,6 +1733,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 128.27) (xy 167.64 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf915f16-81ca-4564-ad49-6f181fa796b6")
+	)
+	(wire
+		(pts
 			(xy 147.32 96.52) (xy 194.31 96.52)
 		)
 		(stroke
@@ -1599,7 +1813,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 128.27) (xy 167.64 128.27)
+			(xy 147.32 128.27) (xy 153.67 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1715,6 +1929,82 @@
 		(uuid "7b3782bf-9d25-4a78-a902-5b355cd857cb")
 	)
 	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 156.21 128.27 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "074b19d8-a893-4e10-86ea-c0cf8102435f")
+		(property "Reference" "NT1"
+			(at 156.21 126.492 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 156.21 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "hn_lib:hn_nettie_small"
+			(at 156.21 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 156.21 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 156.21 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e9d61743-f6fc-4232-8c8e-d0754bcd49c7")
+		)
+		(pin "2"
+			(uuid "1ee66c5c-ea23-4e20-a454-457be11b7d6e")
+		)
+		(instances
+			(project ""
+				(path "/c8b2ce32-1e5b-45e4-8f0b-d70c39b97a8d/8fe2ea39-ebd7-4daf-985d-a367b78cd187"
+					(reference "NT1")
+					(unit 1)
+				)
+				(path "/c8b2ce32-1e5b-45e4-8f0b-d70c39b97a8d/a220d48a-69fc-41ce-bc6b-34f6bd72a7e3"
+					(reference "NT3")
+					(unit 1)
+				)
+				(path "/c8b2ce32-1e5b-45e4-8f0b-d70c39b97a8d/dc9b52d6-60df-4069-b1a4-c5fd3170de54"
+					(reference "NT4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 167.64 123.19 0)
 		(unit 1)
@@ -1785,7 +2075,7 @@
 			(uuid "f956d9bc-656e-4414-9c4f-542f3633084f")
 		)
 		(instances
-			(project "spinor-r2a"
+			(project "spinor-r2.1"
 				(path "/c8b2ce32-1e5b-45e4-8f0b-d70c39b97a8d/8fe2ea39-ebd7-4daf-985d-a367b78cd187"
 					(reference "C25")
 					(unit 1)
@@ -1830,7 +2120,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWire-1.5sqmm_1x01_D1.7mm_OD3.9mm"
+		(property "Footprint" "Connector_Wire:SolderWire-1sqmm_1x01_D1.4mm_OD2.7mm"
 			(at 199.39 96.52 0)
 			(effects
 				(font
@@ -1959,7 +2249,7 @@
 			(uuid "83f780b5-5584-4288-803d-4b8abc6a1be8")
 		)
 		(instances
-			(project "spinor-r2a"
+			(project "spinor-r2.1"
 				(path "/c8b2ce32-1e5b-45e4-8f0b-d70c39b97a8d/8fe2ea39-ebd7-4daf-985d-a367b78cd187"
 					(reference "Q1")
 					(unit 1)
@@ -2032,7 +2322,7 @@
 			(uuid "01eb6545-b995-4593-b3c6-4806656fe0c8")
 		)
 		(instances
-			(project "spinor-r2a"
+			(project "spinor-r2.1"
 				(path "/c8b2ce32-1e5b-45e4-8f0b-d70c39b97a8d/8fe2ea39-ebd7-4daf-985d-a367b78cd187"
 					(reference "#PWR035")
 					(unit 1)
@@ -2117,7 +2407,7 @@
 			(uuid "70828bfa-7fdd-4d71-bc77-1424eb608bc9")
 		)
 		(instances
-			(project "spinor-r2a"
+			(project "spinor-r2.1"
 				(path "/c8b2ce32-1e5b-45e4-8f0b-d70c39b97a8d/8fe2ea39-ebd7-4daf-985d-a367b78cd187"
 					(reference "R22")
 					(unit 1)
@@ -2202,7 +2492,7 @@
 			(uuid "4d890bcf-4a04-485c-b042-8d1b789e1329")
 		)
 		(instances
-			(project "spinor-r2a"
+			(project "spinor-r2.1"
 				(path "/c8b2ce32-1e5b-45e4-8f0b-d70c39b97a8d/8fe2ea39-ebd7-4daf-985d-a367b78cd187"
 					(reference "D4")
 					(unit 1)
@@ -2287,7 +2577,7 @@
 			(uuid "9877566d-c6de-4e54-aa0b-08a0c3f36f1d")
 		)
 		(instances
-			(project "spinor-r2a"
+			(project "spinor-r2.1"
 				(path "/c8b2ce32-1e5b-45e4-8f0b-d70c39b97a8d/8fe2ea39-ebd7-4daf-985d-a367b78cd187"
 					(reference "R21")
 					(unit 1)
@@ -2376,7 +2666,7 @@
 			(uuid "d22df078-afa0-491e-9020-9e2e8f821973")
 		)
 		(instances
-			(project "spinor-r2a"
+			(project "spinor-r2.1"
 				(path "/c8b2ce32-1e5b-45e4-8f0b-d70c39b97a8d/8fe2ea39-ebd7-4daf-985d-a367b78cd187"
 					(reference "Q2")
 					(unit 1)
@@ -2463,7 +2753,7 @@
 			(uuid "596c0635-5317-4cd8-b3ae-6a19cbade421")
 		)
 		(instances
-			(project "spinor-r2a"
+			(project "spinor-r2.1"
 				(path "/c8b2ce32-1e5b-45e4-8f0b-d70c39b97a8d/8fe2ea39-ebd7-4daf-985d-a367b78cd187"
 					(reference "D6")
 					(unit 1)
@@ -2546,7 +2836,7 @@
 			(uuid "90b97a50-3dc6-4a98-8d00-f64b817b4efb")
 		)
 		(instances
-			(project "spinor-r2a"
+			(project "spinor-r2.1"
 				(path "/c8b2ce32-1e5b-45e4-8f0b-d70c39b97a8d/8fe2ea39-ebd7-4daf-985d-a367b78cd187"
 					(reference "R23")
 					(unit 1)
@@ -2619,7 +2909,7 @@
 			(uuid "48d5cc79-e497-4287-9756-96c41fd65ec5")
 		)
 		(instances
-			(project "spinor-r2a"
+			(project "spinor-r2.1"
 				(path "/c8b2ce32-1e5b-45e4-8f0b-d70c39b97a8d/8fe2ea39-ebd7-4daf-985d-a367b78cd187"
 					(reference "#PWR036")
 					(unit 1)
@@ -2706,7 +2996,7 @@
 			(uuid "253b90e5-c6b5-46c6-b19f-dd9a33d5e957")
 		)
 		(instances
-			(project "spinor-r2a"
+			(project "spinor-r2.1"
 				(path "/c8b2ce32-1e5b-45e4-8f0b-d70c39b97a8d/8fe2ea39-ebd7-4daf-985d-a367b78cd187"
 					(reference "C24")
 					(unit 1)
@@ -2791,7 +3081,7 @@
 			(uuid "4cd659b5-ecfc-4d80-a3ea-16244a54e671")
 		)
 		(instances
-			(project "spinor-r2a"
+			(project "spinor-r2.1"
 				(path "/c8b2ce32-1e5b-45e4-8f0b-d70c39b97a8d/8fe2ea39-ebd7-4daf-985d-a367b78cd187"
 					(reference "D5")
 					(unit 1)

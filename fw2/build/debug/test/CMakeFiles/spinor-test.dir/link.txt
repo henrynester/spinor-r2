@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/spinor-test.dir/link.d "CMakeFiles/spinor-test.dir/test_maths.cpp.o" "CMakeFiles/spinor-test.dir/test_foc_sitl.cpp.o" "CMakeFiles/spinor-test.dir/pmsm_sim.cpp.o" "CMakeFiles/spinor-test.dir/__/src/foc/pmsm_controller.cpp.o" -o /home/henry/Documents/robotics/spinor/fw2/spinor-test  ../lib/libgtest_main.a ../lib/libgtest.a
