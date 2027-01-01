@@ -7192,12 +7192,6 @@
 		(uuid "c0e46847-623d-4c03-a108-3eeb892b45d7")
 	)
 	(junction
-		(at 92.71 39.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c12d7c6e-87e2-4e9b-b424-3a2a16be2e7f")
-	)
-	(junction
 		(at 369.57 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8988,16 +8982,6 @@
 			(type default)
 		)
 		(uuid "437278db-66a7-4947-8936-5595679f4002")
-	)
-	(wire
-		(pts
-			(xy 97.79 40.64) (xy 97.79 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4483ad54-7be6-4613-a01f-b0df91dca462")
 	)
 	(wire
 		(pts
@@ -11758,16 +11742,6 @@
 			(type default)
 		)
 		(uuid "ca159c65-5b24-41dc-9450-602a7a3c592f")
-	)
-	(wire
-		(pts
-			(xy 97.79 39.37) (xy 92.71 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca59320f-edbc-42e8-b13d-1df5d0f447d8")
 	)
 	(wire
 		(pts
@@ -15198,6 +15172,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape diamond)
+		(at 162.56 35.56 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f8ae00a0-0de4-41da-9e5a-993421a16145")
+		(property "Netclass" "LV_PWR"
+			(at 163.7665 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
