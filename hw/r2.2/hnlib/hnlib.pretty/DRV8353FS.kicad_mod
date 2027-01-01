@@ -52,6 +52,7 @@
 			)
 		)
 	)
+	(clearance 0.2)
 	(attr smd)
 	(fp_line
 		(start -3.175 -3.175)

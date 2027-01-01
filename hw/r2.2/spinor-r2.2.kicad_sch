@@ -17269,7 +17269,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMB"
+		(property "Footprint" "hnlib:D_SMB"
 			(at 82.55 34.29 0)
 			(effects
 				(font
@@ -17743,7 +17743,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:DFN-8_2x2mm_P0.5mm"
+		(property "Footprint" "hnlib:MAX15062"
 			(at 186.69 16.51 0)
 			(effects
 				(font

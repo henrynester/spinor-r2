@@ -177,17 +177,17 @@
 		(uuid "e7a2660d-8a2e-434a-874d-54ff3499db57")
 	)
 	(fp_line
-		(start -9.65 -13.6)
-		(end -9.65 2.25)
+		(start -9.6 -13.6)
+		(end -9.6 -8.2)
 		(stroke
 			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "944e67b5-5e42-4df5-8d91-a884f8ddc86a")
+		(uuid "4d27bb82-9a9b-4425-85d8-033a99e32993")
 	)
 	(fp_line
-		(start -9.65 -13.6)
+		(start -9.6 -13.6)
 		(end 4.65 -13.6)
 		(stroke
 			(width 0.05)
@@ -197,8 +197,48 @@
 		(uuid "0e826d7e-090c-4b2b-851d-185dc4f4d710")
 	)
 	(fp_line
-		(start -9.65 2.25)
-		(end 4.65 2.25)
+		(start -8.05 -8.2)
+		(end -9.6 -8.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9da9981e-3943-4779-a23f-66a1eb948fa7")
+	)
+	(fp_line
+		(start -8.05 -8.2)
+		(end -8.05 -3.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a67aec06-ac15-4ea7-9c54-17a5c5f91cd6")
+	)
+	(fp_line
+		(start -8.05 -3.5)
+		(end -6.7 -3.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4ab2c59d-938e-45f1-ad6d-cb04a7ef0f6e")
+	)
+	(fp_line
+		(start -6.7 -3.5)
+		(end -6.7 1.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6996d3d3-eecd-4fa5-94ea-a51652fea530")
+	)
+	(fp_line
+		(start -6.7 1.7)
+		(end 1.7 1.7)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -207,8 +247,48 @@
 		(uuid "20d959cd-e663-40b4-80ad-50d232308a1a")
 	)
 	(fp_line
+		(start 1.7 -3.5)
+		(end 1.7 1.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "043c08ad-caf4-482b-bdf3-74adaa9cf275")
+	)
+	(fp_line
+		(start 3.1 -8.2)
+		(end 3.1 -3.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "49f4e2be-01d2-4239-9831-1cd883304bcf")
+	)
+	(fp_line
+		(start 3.1 -8.2)
+		(end 4.65 -8.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "768853f4-a1f9-47af-8996-3c7e9e233b3e")
+	)
+	(fp_line
+		(start 3.1 -3.5)
+		(end 1.7 -3.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "658442a2-a205-4935-b7d1-8cd43af7674c")
+	)
+	(fp_line
 		(start 4.65 -13.6)
-		(end 4.65 2.25)
+		(end 4.65 -8.2)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -387,18 +467,17 @@
 		(remove_unused_layers no)
 		(uuid "b8a68313-cd14-4a06-8213-437cc9450e9a")
 	)
-	(pad "1" thru_hole roundrect
+	(pad "1" thru_hole circle
 		(at 0 0)
-		(size 3.5 3.5)
+		(size 3.2 3.2)
 		(drill 1.9)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(roundrect_rratio 0.22)
 		(uuid "3c08777f-6352-4a31-ad4f-79ad6b02212f")
 	)
 	(pad "2" thru_hole circle
 		(at -5 0)
-		(size 3.5 3.5)
+		(size 3.2 3.2)
 		(drill 1.9)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
