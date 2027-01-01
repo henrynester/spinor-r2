@@ -10,199 +10,6 @@
 		(rev "2.2")
 	)
 	(lib_symbols
-		(symbol "Connector:Conn_ARM_SWD_TagConnect_TC2030"
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(property "Reference" "J"
-				(at 2.54 11.43 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_ARM_SWD_TagConnect_TC2030"
-				(at 5.08 8.89 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-FP_2x03_P1.27mm_Vertical"
-				(at 0 -17.78 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/TC2030-CTX_1.pdf"
-				(at 0 -15.24 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Tag-Connect ARM Cortex SWD JTAG connector, 6 pin"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "Cortex Debug Connector ARM SWD JTAG"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "*TC2030*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Conn_ARM_SWD_TagConnect_TC2030_0_0"
-				(pin power_in line
-					(at -2.54 10.16 270)
-					(length 2.54)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 -10.16 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin open_collector line
-					(at 7.62 5.08 180)
-					(length 2.54)
-					(name "~{RESET}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "SWCLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "TCK" output line)
-				)
-				(pin bidirectional line
-					(at 7.62 -2.54 180)
-					(length 2.54)
-					(name "SWDIO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "TMS" bidirectional line)
-				)
-				(pin input line
-					(at 7.62 -5.08 180)
-					(length 2.54)
-					(name "SWO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "TDO" input line)
-				)
-			)
-			(symbol "Conn_ARM_SWD_TagConnect_TC2030_0_1"
-				(rectangle
-					(start -5.08 7.62)
-					(end 5.08 -7.62)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -756,6 +563,303 @@
 				)
 				(pin passive line
 					(at 0 -7.62 90)
+					(length 3.048)
+					(name "MountPin"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic_MountingPin:Conn_01x06_MountingPin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x06_MountingPin"
+				(at 1.27 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connectable mounting pin connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??-1MP*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x06_MountingPin_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -9.652) (xy 1.016 -9.652)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "Mounting"
+					(at 0 -9.271 0)
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -12.7 90)
 					(length 3.048)
 					(name "MountPin"
 						(effects
@@ -2623,15 +2727,6 @@
 				)
 			)
 			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "WQFN40_RTA_TEX WQFN40_RTA_TEX-M WQFN40_RTA_TEX-L"
 				(at 0 0 0)
 				(effects
 					(font
@@ -6497,6 +6592,12 @@
 		(uuid "117e5962-2cd3-4efa-97c4-ff4486fcd7f0")
 	)
 	(junction
+		(at 215.9 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1248a212-155b-4559-b569-be0160bf62f5")
+	)
+	(junction
 		(at 132.08 360.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6827,6 +6928,12 @@
 		(uuid "719b4c94-0200-4a4b-b1ac-c419b2e28cbf")
 	)
 	(junction
+		(at 41.91 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "77c6bea6-6ad2-4cf3-b59d-03b0da18b773")
+	)
+	(junction
 		(at 118.11 243.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6923,6 +7030,18 @@
 		(uuid "a04cfd6b-0fda-45da-a811-b50809800e8a")
 	)
 	(junction
+		(at 217.17 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a0f726c9-1de2-4c04-9d06-a3e93aa27a7c")
+	)
+	(junction
+		(at 116.84 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a17a87a3-f28c-45a7-bd28-f39c13166e34")
+	)
+	(junction
 		(at 168.91 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6951,6 +7070,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a6d9a138-d3bc-476c-b164-290c9659a930")
+	)
+	(junction
+		(at 194.31 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aaf7c534-3903-4687-a311-49541c263cdf")
 	)
 	(junction
 		(at 60.96 173.99)
@@ -7255,10 +7380,6 @@
 		(uuid "145fbd9f-c4e4-4005-86d6-557161c9ba52")
 	)
 	(no_connect
-		(at 356.87 127)
-		(uuid "18b4e44c-a269-4154-a12f-e3191b2b2f38")
-	)
-	(no_connect
 		(at 328.93 384.81)
 		(uuid "1a774813-e805-41f7-ae8e-d8298f2a1203")
 	)
@@ -7279,10 +7400,6 @@
 		(uuid "4318ff33-df06-4b3d-98bb-34e8f1282243")
 	)
 	(no_connect
-		(at 356.87 121.92)
-		(uuid "4e3d80ce-7f28-4ebd-8e6a-b36e9ff31c0a")
-	)
-	(no_connect
 		(at 328.93 377.19)
 		(uuid "5fab6c39-0700-4514-b091-2367c7c8258b")
 	)
@@ -7295,8 +7412,24 @@
 		(uuid "66350461-c1d3-43a6-8d86-b4be0d5a9a5a")
 	)
 	(no_connect
+		(at 356.87 129.54)
+		(uuid "669ae7c0-cc95-4dc2-89c3-5d0eb271bdec")
+	)
+	(no_connect
+		(at 297.18 90.17)
+		(uuid "9208fb9b-1f6b-4489-b330-87b533ca064c")
+	)
+	(no_connect
+		(at 356.87 147.32)
+		(uuid "9b162870-1aba-49cd-817b-70f60a813a0d")
+	)
+	(no_connect
 		(at 356.87 175.26)
 		(uuid "9f617c4f-d5e2-4ad4-b24b-c0612e1379f0")
+	)
+	(no_connect
+		(at 356.87 149.86)
+		(uuid "a465e4de-5097-424c-ac38-6a9a6c48d986")
 	)
 	(no_connect
 		(at 328.93 387.35)
@@ -7458,6 +7591,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 45.72) (xy 215.9 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05a6f5fa-4481-4871-a9f4-24370cf1eee7")
+	)
+	(wire
+		(pts
 			(xy 110.49 227.33) (xy 110.49 224.79)
 		)
 		(stroke
@@ -7465,6 +7608,16 @@
 			(type default)
 		)
 		(uuid "0654e59f-b499-4b6d-9fa9-61f477161f27")
+	)
+	(wire
+		(pts
+			(xy 187.96 121.92) (xy 194.31 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0707a5f7-70f0-4c8e-b71f-164282f67f14")
 	)
 	(wire
 		(pts
@@ -7648,6 +7801,16 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 120.65) (xy 116.84 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ec66e89-bba7-4312-a2b2-6d439167ea29")
+	)
+	(wire
+		(pts
 			(xy 64.77 123.19) (xy 64.77 121.92)
 		)
 		(stroke
@@ -7728,6 +7891,16 @@
 	)
 	(wire
 		(pts
+			(xy 281.94 74.93) (xy 281.94 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1376d265-7d9c-4a00-8b18-a244731f112d")
+	)
+	(wire
+		(pts
 			(xy 115.57 350.52) (xy 115.57 351.79)
 		)
 		(stroke
@@ -7765,6 +7938,16 @@
 			(type default)
 		)
 		(uuid "145f0302-812b-45b4-885d-0681bb1a7e33")
+	)
+	(wire
+		(pts
+			(xy 267.97 375.92) (xy 278.13 375.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14a2b052-a1ac-4939-a3df-e583afe3af43")
 	)
 	(wire
 		(pts
@@ -7808,7 +7991,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 147.32) (xy 369.57 147.32)
+			(xy 321.31 160.02) (xy 308.61 160.02)
 		)
 		(stroke
 			(width 0)
@@ -7968,7 +8151,7 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 160.02) (xy 308.61 160.02)
+			(xy 356.87 127) (xy 369.57 127)
 		)
 		(stroke
 			(width 0)
@@ -7995,6 +8178,16 @@
 			(type default)
 		)
 		(uuid "230415d3-e650-4b12-a354-f6bf1dce0f8f")
+	)
+	(wire
+		(pts
+			(xy 130.81 121.92) (xy 137.16 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2361270d-d54d-4573-a027-79ed1d16442b")
 	)
 	(wire
 		(pts
@@ -8068,7 +8261,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 149.86) (xy 369.57 149.86)
+			(xy 356.87 121.92) (xy 369.57 121.92)
 		)
 		(stroke
 			(width 0)
@@ -8118,7 +8311,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 142.24) (xy 368.3 142.24)
+			(xy 356.87 142.24) (xy 364.49 142.24)
 		)
 		(stroke
 			(width 0)
@@ -8185,16 +8378,6 @@
 			(type default)
 		)
 		(uuid "2ca8fbec-1243-4c70-8c5c-c047588abdd6")
-	)
-	(wire
-		(pts
-			(xy 281.94 90.17) (xy 297.18 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2cfa3dfa-0d66-4cbc-90f4-d974668a7d92")
 	)
 	(wire
 		(pts
@@ -8315,6 +8498,16 @@
 			(type default)
 		)
 		(uuid "30c12043-4826-4c58-96a7-704e8f513b2d")
+	)
+	(wire
+		(pts
+			(xy 217.17 25.4) (xy 219.71 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30c7d463-7c06-4544-991b-03d2ddc0c8dc")
 	)
 	(wire
 		(pts
@@ -8638,7 +8831,7 @@
 	)
 	(wire
 		(pts
-			(xy 285.75 373.38) (xy 295.91 373.38)
+			(xy 267.97 373.38) (xy 295.91 373.38)
 		)
 		(stroke
 			(width 0)
@@ -8778,13 +8971,13 @@
 	)
 	(wire
 		(pts
-			(xy 312.42 397.51) (xy 312.42 398.78)
+			(xy 215.9 49.53) (xy 186.69 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "42779981-0e8c-4c59-b39c-ce27fd8f6ef9")
+		(uuid "42abdfba-7f95-4959-be11-7886ea24db6c")
 	)
 	(wire
 		(pts
@@ -8898,6 +9091,16 @@
 	)
 	(wire
 		(pts
+			(xy 312.42 397.51) (xy 312.42 400.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49676e6c-aa18-4aea-af4d-4d3608962ea0")
+	)
+	(wire
+		(pts
 			(xy 121.92 222.25) (xy 125.73 222.25)
 		)
 		(stroke
@@ -8988,7 +9191,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 25.4) (xy 219.71 25.4)
+			(xy 215.9 25.4) (xy 217.17 25.4)
 		)
 		(stroke
 			(width 0)
@@ -9298,7 +9501,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 49.53) (xy 186.69 49.53)
+			(xy 223.52 49.53) (xy 215.9 49.53)
 		)
 		(stroke
 			(width 0)
@@ -9515,6 +9718,16 @@
 			(type default)
 		)
 		(uuid "67a261d2-5674-4754-af04-2e8898214e8e")
+	)
+	(wire
+		(pts
+			(xy 41.91 120.65) (xy 41.91 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67c87c4f-e6a7-4211-b038-10067e9dfee0")
 	)
 	(wire
 		(pts
@@ -9778,7 +9991,7 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 95.25) (xy 307.34 97.79)
+			(xy 302.26 95.25) (xy 302.26 97.79)
 		)
 		(stroke
 			(width 0)
@@ -9858,6 +10071,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 24.13) (xy 217.17 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a2d5b77-ab17-4530-bcad-63b30c3b77b5")
+	)
+	(wire
+		(pts
 			(xy 241.3 119.38) (xy 241.3 100.33)
 		)
 		(stroke
@@ -9915,6 +10138,16 @@
 			(type default)
 		)
 		(uuid "7c1992b0-9f62-4861-8c33-ce695c99bdba")
+	)
+	(wire
+		(pts
+			(xy 194.31 121.92) (xy 203.2 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d724288-a18c-4528-9cf3-66153d38a8ce")
 	)
 	(wire
 		(pts
@@ -10105,6 +10338,16 @@
 			(type default)
 		)
 		(uuid "85afe921-41d2-4d90-99b3-807900d459dd")
+	)
+	(wire
+		(pts
+			(xy 55.88 121.92) (xy 60.96 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85d46bf4-9d12-436c-ab81-50c8019f9a15")
 	)
 	(wire
 		(pts
@@ -10348,6 +10591,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 121.92) (xy 41.91 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "915743a8-4bd5-4396-a6dd-a593c627af68")
+	)
+	(wire
+		(pts
 			(xy 30.48 30.48) (xy 34.29 30.48)
 		)
 		(stroke
@@ -10508,6 +10761,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 121.92) (xy 116.84 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ade15ea-8546-4058-a8c2-446a7266c8fd")
+	)
+	(wire
+		(pts
 			(xy 115.57 135.89) (xy 118.11 135.89)
 		)
 		(stroke
@@ -10605,6 +10868,16 @@
 			(type default)
 		)
 		(uuid "9fc29e35-7ff7-401b-8223-d2d748722b96")
+	)
+	(wire
+		(pts
+			(xy 267.97 378.46) (xy 278.13 378.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a10865ea-67ff-4435-b18e-56f51a295c56")
 	)
 	(wire
 		(pts
@@ -11268,6 +11541,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 120.65) (xy 194.31 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1bd4417-27ee-40c6-bad5-789f110715c9")
+	)
+	(wire
+		(pts
 			(xy 168.91 25.4) (xy 173.99 25.4)
 		)
 		(stroke
@@ -11418,6 +11701,16 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 121.92) (xy 125.73 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c82ab4d1-146d-4696-9176-0104874ab6ee")
+	)
+	(wire
+		(pts
 			(xy 116.84 106.68) (xy 116.84 107.95)
 		)
 		(stroke
@@ -11475,6 +11768,16 @@
 			(type default)
 		)
 		(uuid "ca59320f-edbc-42e8-b13d-1df5d0f447d8")
+	)
+	(wire
+		(pts
+			(xy 369.57 142.24) (xy 373.38 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbdc67d6-7391-4a15-9872-8bb8318972e8")
 	)
 	(wire
 		(pts
@@ -11778,6 +12081,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 121.92) (xy 213.36 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d821eb78-4792-42f0-ac08-de2ed8207378")
+	)
+	(wire
+		(pts
 			(xy 241.3 100.33) (xy 213.36 100.33)
 		)
 		(stroke
@@ -11935,6 +12248,26 @@
 			(type default)
 		)
 		(uuid "dec2a9c2-2a50-46e9-9a32-941a1cdcdf02")
+	)
+	(wire
+		(pts
+			(xy 41.91 121.92) (xy 50.8 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dec503b4-e4fa-4875-91c7-3147b72ff496")
+	)
+	(wire
+		(pts
+			(xy 281.94 77.47) (xy 297.18 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df18bf26-0b7d-424b-866f-cf62e67cdc94")
 	)
 	(wire
 		(pts
@@ -12408,6 +12741,16 @@
 	)
 	(wire
 		(pts
+			(xy 278.13 83.82) (xy 278.13 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f09800a9-515e-46f4-a4eb-b6c397d3c812")
+	)
+	(wire
+		(pts
 			(xy 102.87 242.57) (xy 102.87 245.11)
 		)
 		(stroke
@@ -12448,7 +12791,7 @@
 	)
 	(wire
 		(pts
-			(xy 285.75 381) (xy 295.91 381)
+			(xy 267.97 381) (xy 295.91 381)
 		)
 		(stroke
 			(width 0)
@@ -12588,16 +12931,6 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 129.54) (xy 369.57 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9b3de2c-7a50-4d8f-9c70-9b4baeb1b25f")
-	)
-	(wire
-		(pts
 			(xy 438.15 151.13) (xy 450.85 151.13)
 		)
 		(stroke
@@ -12685,6 +13018,16 @@
 			(type default)
 		)
 		(uuid "fe366a2c-6685-4619-a616-c7092e192cf2")
+	)
+	(wire
+		(pts
+			(xy 278.13 82.55) (xy 297.18 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe4fd4b0-971a-4fab-87e3-25973e94e67c")
 	)
 	(wire
 		(pts
@@ -12776,16 +13119,6 @@
 		)
 		(uuid "0846986c-f6c4-4932-bef8-55a411e06d83")
 	)
-	(label "swo"
-		(at 281.94 90.17 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "091a9c00-3a78-4680-90c0-65fd2a3f4fe2")
-	)
 	(label "phase_c"
 		(at 217.17 121.92 0)
 		(effects
@@ -12857,7 +13190,7 @@
 		(uuid "15cf8962-b56b-4e78-b53f-3fb609ea568e")
 	)
 	(label "enc_miso"
-		(at 285.75 381 0)
+		(at 267.97 381 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12866,7 +13199,7 @@
 		)
 		(uuid "191fb24b-234c-40f2-aa10-84734d788ca5")
 	)
-	(label "spc"
+	(label "ic_+"
 		(at 191.77 162.56 0)
 		(effects
 			(font
@@ -12947,7 +13280,7 @@
 		(uuid "27198596-a1c0-4fd0-aca8-f54b91965cb5")
 	)
 	(label "cph"
-		(at 114.3 242.57 90)
+		(at 118.11 242.57 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13026,7 +13359,7 @@
 		)
 		(uuid "374c5845-b4fe-4db4-8e41-d613d72d1adc")
 	)
-	(label "sna"
+	(label "ia_-"
 		(at 39.37 173.99 0)
 		(effects
 			(font
@@ -13106,7 +13439,7 @@
 		)
 		(uuid "44e49af2-0ccb-4834-a08c-fca150785f3a")
 	)
-	(label "spb"
+	(label "ib_+"
 		(at 115.57 162.56 0)
 		(effects
 			(font
@@ -13137,16 +13470,16 @@
 		(uuid "483aeee6-6696-478d-a7ed-1d8fc79e341c")
 	)
 	(label "drv_nfault"
-		(at 369.57 147.32 180)
+		(at 308.61 160.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "48d75957-d4c3-4205-bb1c-5d649c2adacf")
 	)
-	(label "spc"
+	(label "ic_+"
 		(at 151.13 297.18 180)
 		(effects
 			(font
@@ -13166,7 +13499,7 @@
 		)
 		(uuid "4a60eccc-eb86-466c-a830-d536714f4a31")
 	)
-	(label "snb"
+	(label "ib_-"
 		(at 115.57 173.99 0)
 		(effects
 			(font
@@ -13216,7 +13549,7 @@
 		)
 		(uuid "53b7fac4-5169-4ca7-ab04-4128886dc904")
 	)
-	(label "snb"
+	(label "ib_-"
 		(at 151.13 293.37 180)
 		(effects
 			(font
@@ -13246,7 +13579,7 @@
 		)
 		(uuid "561488f7-853e-4b6e-9792-3c6d95df11f2")
 	)
-	(label "phase_a"
+	(label "sha"
 		(at 151.13 259.08 180)
 		(effects
 			(font
@@ -13266,7 +13599,7 @@
 		)
 		(uuid "563cf64b-f269-4d48-8d13-17b507cbc677")
 	)
-	(label "spa"
+	(label "ia_+"
 		(at 151.13 284.48 180)
 		(effects
 			(font
@@ -13276,7 +13609,7 @@
 		)
 		(uuid "571c430f-dfc1-48e0-a4ed-63e5ebdbd77d")
 	)
-	(label "sna"
+	(label "ia_-"
 		(at 151.13 287.02 180)
 		(effects
 			(font
@@ -13316,7 +13649,17 @@
 		)
 		(uuid "5a9b00e7-5d8a-41fa-8f5b-b2e4a47ec53a")
 	)
-	(label "phase_b"
+	(label "boot0"
+		(at 358.14 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5af65343-72fb-4d5b-92a1-f2c2b1957bf3")
+	)
+	(label "shb"
 		(at 151.13 267.97 180)
 		(effects
 			(font
@@ -13377,7 +13720,7 @@
 		(uuid "62a109da-c3ca-40af-950d-a0415a04aa61")
 	)
 	(label "enc_mosi"
-		(at 285.75 378.46 0)
+		(at 267.97 378.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13416,7 +13759,7 @@
 		)
 		(uuid "70e6ef2e-033f-4756-a3bb-00c20a7d1787")
 	)
-	(label "canl"
+	(label "can_-"
 		(at 300.99 295.91 0)
 		(effects
 			(font
@@ -13447,7 +13790,7 @@
 		(uuid "78c97466-b129-4adc-9d40-af040de25a5b")
 	)
 	(label "cpl"
-		(at 118.11 242.57 90)
+		(at 114.3 242.57 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13487,7 +13830,7 @@
 		(uuid "88b951a0-6d24-4512-baea-09e73c0c24df")
 	)
 	(label "drv_ncs"
-		(at 369.57 149.86 180)
+		(at 369.57 121.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13497,16 +13840,16 @@
 		(uuid "8921b457-b57e-4bb8-91c8-3f6ab58b9c03")
 	)
 	(label "enc_ncs"
-		(at 308.61 160.02 0)
+		(at 369.57 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "8b6f9588-401f-405e-b9d3-09ee69e4edc4")
 	)
-	(label "spa"
+	(label "ia_+"
 		(at 39.37 162.56 0)
 		(effects
 			(font
@@ -13537,7 +13880,7 @@
 		(uuid "9133abe0-ca80-4969-83e5-cd40d823fb23")
 	)
 	(label "enc_ncs"
-		(at 285.75 373.38 0)
+		(at 267.97 373.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13626,7 +13969,7 @@
 		)
 		(uuid "a406faf2-d8f2-4f71-857d-78e94727d408")
 	)
-	(label "phase_c"
+	(label "shc"
 		(at 151.13 276.86 180)
 		(effects
 			(font
@@ -13706,7 +14049,7 @@
 		)
 		(uuid "aa0bfb97-9457-4bbe-861e-008adcd594ba")
 	)
-	(label "snc"
+	(label "ic_-"
 		(at 151.13 299.72 180)
 		(effects
 			(font
@@ -13736,7 +14079,7 @@
 		)
 		(uuid "aba60dda-9cbb-4c27-b7a4-64c5d79629f5")
 	)
-	(label "snc"
+	(label "ic_-"
 		(at 191.77 173.99 0)
 		(effects
 			(font
@@ -13746,7 +14089,7 @@
 		)
 		(uuid "ac4c797d-b20a-4534-8879-86d72d93dfb8")
 	)
-	(label "canh"
+	(label "can_+"
 		(at 300.99 290.83 0)
 		(effects
 			(font
@@ -13755,16 +14098,6 @@
 			(justify left bottom)
 		)
 		(uuid "adc4ef57-62e6-4ee2-9c67-85a273dfd821")
-	)
-	(label "swo"
-		(at 369.57 129.54 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "afa3673a-eaaa-4c18-ab4c-b11e74638bef")
 	)
 	(label "temp_mtr"
 		(at 500.38 151.13 180)
@@ -13776,7 +14109,7 @@
 		)
 		(uuid "bc7b5690-a370-4158-9ef5-81331673618a")
 	)
-	(label "spb"
+	(label "ib_+"
 		(at 151.13 290.83 180)
 		(effects
 			(font
@@ -13886,6 +14219,16 @@
 		)
 		(uuid "d9a7fd35-ca58-48ae-a325-5362d3c55c02")
 	)
+	(label "shb"
+		(at 110.49 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "da7decf9-c974-46e3-b88c-bf011ea18d27")
+	)
 	(label "i_c_filt"
 		(at 264.16 219.71 0)
 		(effects
@@ -13957,7 +14300,7 @@
 		(uuid "e67fe025-d32f-4899-91b0-cfdf01113a64")
 	)
 	(label "enc_sck"
-		(at 285.75 375.92 0)
+		(at 267.97 375.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13985,6 +14328,16 @@
 			(justify right bottom)
 		)
 		(uuid "e6fa5913-9b4e-499a-8cc3-13e335f12ff0")
+	)
+	(label "sha"
+		(at 35.56 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e73aea99-5f3a-46d4-b2bc-72abc33fb332")
 	)
 	(label "v_bus"
 		(at 52.07 92.71 0)
@@ -14065,6 +14418,16 @@
 			(justify left bottom)
 		)
 		(uuid "f3db4f91-e46b-466d-945a-3592ae6d5eab")
+	)
+	(label "shc"
+		(at 187.96 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f641b623-ce5f-4b40-8bc1-614dbacf3907")
 	)
 	(label "led_red"
 		(at 222.25 246.38 0)
@@ -14177,6 +14540,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape diamond)
+		(at 217.17 24.13 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0a5ca562-6703-4c47-a4da-56415458cae4")
+		(property "Netclass" "LV_PWR"
+			(at 218.3765 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -14381,6 +14766,50 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape diamond)
+		(at 215.9 45.72 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3ef0aaeb-c712-465d-93be-b008c51eac96")
+		(property "Netclass" "LV_PWR"
+			(at 217.1065 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape diamond)
+		(at 41.91 120.65 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "52597400-0d07-4e06-94a3-ede0fd2b5cb7")
+		(property "Netclass" "GateDrive"
+			(at 43.1165 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape diamond)
 		(at 45.72 162.56 0)
 		(fields_autoplaced yes)
 		(effects
@@ -14469,6 +14898,28 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape diamond)
+		(at 116.84 120.65 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "644cc781-2ad7-47d3-b9cf-ffdc3db6b716")
+		(property "Netclass" "GateDrive"
+			(at 118.0465 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape diamond)
 		(at 194.31 134.62 0)
 		(fields_autoplaced yes)
 		(effects
@@ -14507,28 +14958,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(netclass_flag ""
-		(length 2.54)
-		(shape diamond)
-		(at 97.79 40.64 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "89025155-3fc1-447e-a4e9-e97f92327d04")
-		(property "Netclass" "HV"
-			(at 98.9965 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -14633,6 +15062,28 @@
 		(uuid "c03d3055-2ba4-47ce-a6cf-0992f2954210")
 		(property "Netclass" "HV"
 			(at 107.696 233.426 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape diamond)
+		(at 194.31 120.65 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c31606eb-6e38-4e7b-82f6-681df8b23a7e")
+		(property "Netclass" "GateDrive"
+			(at 195.5165 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15298,7 +15749,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Schottky diode"
 			(at 118.11 142.24 0)
 			(effects
 				(font
@@ -15846,8 +16297,75 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 281.94 375.92 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "14ae78ff-7399-49b4-857b-6462a9541e8b")
+		(property "Reference" "R28"
+			(at 281.94 375.92 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 285.242 374.904 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 281.94 377.698 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 281.94 375.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 281.94 375.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "a2e935c7-efc4-4cc9-aa8b-4f8e42d2a6c9")
+		)
+		(pin "1"
+			(uuid "2c947321-3477-4af7-ae28-61cd0ed6a72e")
+		)
+		(instances
+			(project "spinor-r2.2"
+				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
+					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 368.3 142.24 90)
+		(at 373.38 142.24 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15856,7 +16374,7 @@
 		(fields_autoplaced yes)
 		(uuid "15cc56d1-bdae-41e4-9b63-6a69b3cf7183")
 		(property "Reference" "#PWR045"
-			(at 374.65 142.24 0)
+			(at 379.73 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15865,7 +16383,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 372.11 142.2399 90)
+			(at 377.19 142.2399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15874,7 +16392,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 368.3 142.24 0)
+			(at 373.38 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15883,7 +16401,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 368.3 142.24 0)
+			(at 373.38 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15892,7 +16410,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 368.3 142.24 0)
+			(at 373.38 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15907,6 +16425,74 @@
 			(project "spinor-r2.2"
 				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
 					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 128.27 121.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1608728a-05ce-4c90-838f-c711a723baa5")
+		(property "Reference" "NT6"
+			(at 128.27 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 128.27 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "hnlib:NetTie-2_SMD_Pad0.35mm"
+			(at 128.27 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 128.27 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 128.27 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "929b134d-67ed-48f4-bed3-431d606d1681")
+		)
+		(pin "2"
+			(uuid "cf0d3457-897e-4275-ba37-4acebc4013cc")
+		)
+		(instances
+			(project "spinor-r2.2"
+				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
+					(reference "NT6")
 					(unit 1)
 				)
 			)
@@ -16320,7 +16906,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 307.34 74.93 0)
+		(at 281.94 74.93 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16329,7 +16915,7 @@
 		(fields_autoplaced yes)
 		(uuid "21eccf90-14c8-4eb5-b576-8408defaae6b")
 		(property "Reference" "#PWR025"
-			(at 307.34 78.74 0)
+			(at 281.94 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16338,7 +16924,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 307.34 69.85 0)
+			(at 281.94 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16346,7 +16932,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 307.34 74.93 0)
+			(at 281.94 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16355,7 +16941,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 307.34 74.93 0)
+			(at 281.94 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16364,7 +16950,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 307.34 74.93 0)
+			(at 281.94 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16480,7 +17066,7 @@
 				)
 			)
 		)
-		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+		(property "Footprint" "hnlib:NetTie-2_SMD_Pad0.15mm"
 			(at 52.07 162.56 0)
 			(effects
 				(font
@@ -16705,7 +17291,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Zener diode"
 			(at 82.55 34.29 0)
 			(effects
 				(font
@@ -16791,6 +17377,73 @@
 			(project ""
 				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
 					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 281.94 378.46 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "282500a5-c898-412b-a6e2-90fabc1d88ff")
+		(property "Reference" "R1"
+			(at 281.94 378.46 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 285.242 377.444 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 281.94 380.238 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 281.94 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 281.94 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d10670aa-674f-4bfd-b9d4-abad8db10904")
+		)
+		(pin "1"
+			(uuid "bf229b73-8712-477a-94bf-c88aa3c778b7")
+		)
+		(instances
+			(project "spinor-r2.2"
+				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -17220,6 +17873,91 @@
 			(project "spinor-r2.2"
 				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
 					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic_MountingPin:Conn_01x06_MountingPin")
+		(at 302.26 82.55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2f79b04a-ba71-4bc3-91a5-cf4177842e0a")
+		(property "Reference" "J11"
+			(at 304.8 82.9055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "JST SH 6P"
+			(at 304.8 85.4455 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "hnlib:SM06B-SRSS-TB"
+			(at 302.26 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 302.26 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connectable mounting pin connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 302.26 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "6"
+			(uuid "b5d75544-ab0f-4808-9b7b-2328cf966e1f")
+		)
+		(pin "3"
+			(uuid "8a1413a0-d4af-4c5d-80e7-31d8ff896fb0")
+		)
+		(pin "1"
+			(uuid "88dcdab0-1fd3-4587-991a-51f10f0b4a51")
+		)
+		(pin "5"
+			(uuid "21daf055-3972-4f29-a315-4614a33afa61")
+		)
+		(pin "4"
+			(uuid "dca68621-4027-4448-878f-a225a78dce20")
+		)
+		(pin "MP"
+			(uuid "af7ff2db-8ce3-44f4-b4b4-cf3ac3764cca")
+		)
+		(pin "2"
+			(uuid "57a13168-8c30-4b52-807e-a82f202ea3b3")
+		)
+		(instances
+			(project ""
+				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -18110,7 +18848,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 307.34 97.79 0)
+		(at 302.26 97.79 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18119,7 +18857,7 @@
 		(fields_autoplaced yes)
 		(uuid "37e68d0f-e302-4d9a-9b12-789c9e76a54e")
 		(property "Reference" "#PWR026"
-			(at 307.34 104.14 0)
+			(at 302.26 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18128,7 +18866,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 307.34 102.87 0)
+			(at 302.26 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18136,7 +18874,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 307.34 97.79 0)
+			(at 302.26 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18145,7 +18883,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 307.34 97.79 0)
+			(at 302.26 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18154,7 +18892,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 307.34 97.79 0)
+			(at 302.26 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19808,7 +20546,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 312.42 398.78 0)
+		(at 312.42 400.05 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -19817,7 +20555,7 @@
 		(fields_autoplaced yes)
 		(uuid "65441b6f-accd-4353-a199-2967a5a6a7d5")
 		(property "Reference" "#PWR027"
-			(at 312.42 405.13 0)
+			(at 312.42 406.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19826,7 +20564,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 312.42 403.86 0)
+			(at 312.42 405.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19834,7 +20572,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 312.42 398.78 0)
+			(at 312.42 400.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19843,7 +20581,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 312.42 398.78 0)
+			(at 312.42 400.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19852,7 +20590,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 312.42 398.78 0)
+			(at 312.42 400.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20001,6 +20739,74 @@
 			(project "spinor-r2.2"
 				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
 					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 53.34 121.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "667a3d91-b7c1-4a90-af03-0944f381253d")
+		(property "Reference" "NT7"
+			(at 53.34 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 53.34 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "hnlib:NetTie-2_SMD_Pad0.35mm"
+			(at 53.34 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 53.34 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 53.34 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "54cd3b09-5517-4b2f-9c77-0b5c9444aa63")
+		)
+		(pin "2"
+			(uuid "670e310a-c51a-4533-9870-c6309d12350c")
+		)
+		(instances
+			(project "spinor-r2.2"
+				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
+					(reference "NT7")
 					(unit 1)
 				)
 			)
@@ -20615,7 +21421,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 322.58 220.98 0)
 			(effects
 				(font
@@ -20717,6 +21523,74 @@
 			(project "spinor-r2.2"
 				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
 					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 204.47 162.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7a478d6b-0091-4ad0-a5bb-b2e4c766e7db")
+		(property "Reference" "NT5"
+			(at 204.47 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 204.47 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "hnlib:NetTie-2_SMD_Pad0.15mm"
+			(at 204.47 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 204.47 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 204.47 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "37e9de98-be1a-49b3-8027-67046cd26be5")
+		)
+		(pin "2"
+			(uuid "5d100798-0590-4151-95cf-7266aaa4527d")
+		)
+		(instances
+			(project "spinor-r2.2"
+				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
+					(reference "NT5")
 					(unit 1)
 				)
 			)
@@ -21947,7 +22821,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 480.06 81.788 90)
 			(effects
 				(font
@@ -23119,74 +23993,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:NetTie_2")
-		(at 128.27 162.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "969fd22f-cfde-4486-abe6-18e11767f13f")
-		(property "Reference" "NT4"
-			(at 128.27 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NetTie_2"
-			(at 128.27 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
-			(at 128.27 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 128.27 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Net tie, 2 pins"
-			(at 128.27 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "18e44994-4f57-46dc-b798-3ecce373cf29")
-		)
-		(pin "2"
-			(uuid "ef76c75f-19f6-495e-b1bf-5d078de00612")
-		)
-		(instances
-			(project "spinor-r2.2"
-				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
-					(reference "NT4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 88.9 123.19 0)
 		(unit 1)
@@ -23567,6 +24373,140 @@
 			(project "spinor-r2.2"
 				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
 					(reference "C39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 128.27 173.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a7276a24-63cb-4aa4-a4de-8b09a3140104")
+		(property "Reference" "NT4"
+			(at 128.27 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 128.27 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "hnlib:NetTie-2_SMD_Pad0.15mm"
+			(at 128.27 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 128.27 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 128.27 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cd9bafb3-f233-4eba-ad56-1eb4d08aa87d")
+		)
+		(pin "2"
+			(uuid "d2b0bcd0-f193-47b0-be4b-abb65d17585f")
+		)
+		(instances
+			(project "spinor-r2.2"
+				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
+					(reference "NT4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 278.13 83.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a8a954c5-b765-40c4-af13-57bc44792391")
+		(property "Reference" "#PWR033"
+			(at 278.13 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 278.13 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 278.13 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 278.13 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 278.13 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f17414e7-9f7e-4a2c-9c4c-ab08ec218348")
+		)
+		(instances
+			(project "spinor-r2.2"
+				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -24253,74 +25193,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:NetTie_2")
-		(at 128.27 173.99 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b3706480-80d3-4610-9d71-1dd1a0d7d17e")
-		(property "Reference" "NT5"
-			(at 128.27 168.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NetTie_2"
-			(at 128.27 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
-			(at 128.27 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 128.27 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Net tie, 2 pins"
-			(at 128.27 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "6f232b24-05ec-4f72-9bb0-28f76584685a")
-		)
-		(pin "2"
-			(uuid "0b2a52c3-36ff-49ff-a715-a4174d58081e")
-		)
-		(instances
-			(project "spinor-r2.2"
-				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
-					(reference "NT5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 297.18 229.87 270)
 		(unit 1)
@@ -24593,6 +25465,74 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 52.07 173.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ba3c9512-7c95-400b-b451-5f9790335acb")
+		(property "Reference" "NT1"
+			(at 52.07 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 52.07 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "hnlib:NetTie-2_SMD_Pad0.15mm"
+			(at 52.07 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 52.07 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 52.07 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dab3ac74-f706-4d53-af4b-60b6f76352e4")
+		)
+		(pin "2"
+			(uuid "baa3670b-c720-4747-8057-b28c94aa34ee")
+		)
+		(instances
+			(project "spinor-r2.2"
+				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
+					(reference "NT1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 518.16 139.7 0)
 		(unit 1)
@@ -24858,16 +25798,16 @@
 	)
 	(symbol
 		(lib_id "Device:NetTie_2")
-		(at 52.07 173.99 0)
+		(at 128.27 162.56 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c55144ca-efb5-4cf0-b442-ff4329f700d8")
+		(uuid "c55e9dd4-c7c4-41e2-bcc7-56ba3ac4b1fb")
 		(property "Reference" "NT3"
-			(at 52.07 168.91 0)
+			(at 128.27 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24875,15 +25815,15 @@
 			)
 		)
 		(property "Value" "NetTie_2"
-			(at 52.07 171.45 0)
+			(at 128.27 160.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
-			(at 52.07 173.99 0)
+		(property "Footprint" "hnlib:NetTie-2_SMD_Pad0.15mm"
+			(at 128.27 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24892,7 +25832,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 52.07 173.99 0)
+			(at 128.27 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24901,7 +25841,7 @@
 			)
 		)
 		(property "Description" "Net tie, 2 pins"
-			(at 52.07 173.99 0)
+			(at 128.27 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24910,10 +25850,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5c1a359e-dadf-4519-abfd-7c23e10e4185")
+			(uuid "3a0068a8-71d0-490c-b9a4-b26ef26c8eb4")
 		)
 		(pin "2"
-			(uuid "ca60a427-888a-4f91-9c1e-771d0504fdb7")
+			(uuid "94453986-9f21-4121-a3e1-d29a03f1944e")
 		)
 		(instances
 			(project "spinor-r2.2"
@@ -24951,7 +25891,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 322.58 215.9 0)
 			(effects
 				(font
@@ -25445,7 +26385,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Schottky diode"
 			(at 41.91 142.24 0)
 			(effects
 				(font
@@ -25678,74 +26618,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:NetTie_2")
-		(at 204.47 173.99 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d33d6499-56c0-4aab-aa0c-bed03c3c56fb")
-		(property "Reference" "NT7"
-			(at 204.47 168.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NetTie_2"
-			(at 204.47 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
-			(at 204.47 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 204.47 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Net tie, 2 pins"
-			(at 204.47 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d26584cc-7bcd-43e5-92c1-4ff1613ef399")
-		)
-		(pin "2"
-			(uuid "8d06be41-16c7-4d46-a62f-c005c1573464")
-		)
-		(instances
-			(project "spinor-r2.2"
-				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
-					(reference "NT7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 194.31 148.59 0)
 		(unit 1)
@@ -25945,88 +26817,6 @@
 			(project ""
 				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
 					(reference "R24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_ARM_SWD_TagConnect_TC2030")
-		(at 304.8 85.09 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "d75f0345-af24-48d6-b0d6-0640faa54742")
-		(property "Reference" "J4"
-			(at 311.15 83.8199 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TC2030-NL"
-			(at 311.15 86.3599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
-			(at 304.8 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/TC2030-CTX_1.pdf"
-			(at 304.8 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Tag-Connect ARM Cortex SWD JTAG connector, 6 pin"
-			(at 304.8 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "5"
-			(uuid "9aca4ff7-f177-4a03-a166-72ff126ecdbf")
-		)
-		(pin "3"
-			(uuid "f7fbd94e-e642-4881-938c-f94cdaf5d24b")
-		)
-		(pin "4"
-			(uuid "ee3f5756-7b57-4950-9e00-ede426acaadb")
-		)
-		(pin "2"
-			(uuid "6b66767a-57d0-465e-9cc9-3528ced88a1a")
-		)
-		(pin "6"
-			(uuid "144f08c5-f07d-4029-bfdb-9362bb2b1a22")
-		)
-		(pin "1"
-			(uuid "dec3e933-662b-478f-8c24-8d16ec6fd41d")
-		)
-		(instances
-			(project ""
-				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
-					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -26525,6 +27315,76 @@
 			(project "spinor-r2.2"
 				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
 					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 367.03 142.24 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e2bcfe1a-883c-4a3a-8382-d4f5d533e562")
+		(property "Reference" "NT10"
+			(at 367.03 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 367.03 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "hnlib:NetTie-2_SMD_Pad0.15mm"
+			(at 367.03 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 367.03 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 367.03 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "26830ada-9c10-46c2-aa70-5f74b3b4272b")
+		)
+		(pin "2"
+			(uuid "0772fda6-2044-4c85-921e-c2559bb5f773")
+		)
+		(instances
+			(project "spinor-r2.2"
+				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
+					(reference "NT10")
 					(unit 1)
 				)
 			)
@@ -27209,7 +28069,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Schottky diode"
 			(at 194.31 142.24 0)
 			(effects
 				(font
@@ -27228,6 +28088,74 @@
 			(project "spinor-r2.2"
 				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
 					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 205.74 121.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f2a504ef-0a5b-41a7-85ef-73da5491b7f3")
+		(property "Reference" "NT8"
+			(at 205.74 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 205.74 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "hnlib:NetTie-2_SMD_Pad0.35mm"
+			(at 205.74 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 205.74 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 205.74 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e4209f24-9792-42f0-bf97-43d5f1542ef8")
+		)
+		(pin "2"
+			(uuid "92c29bb6-73b2-4812-8197-d798883f4c07")
+		)
+		(instances
+			(project "spinor-r2.2"
+				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
+					(reference "NT8")
 					(unit 1)
 				)
 			)
@@ -27452,74 +28380,6 @@
 			(project ""
 				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
 					(reference "#PWR039")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:NetTie_2")
-		(at 204.47 162.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f5eaad7b-01c2-413d-b754-cb2b4e9f734b")
-		(property "Reference" "NT6"
-			(at 204.47 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NetTie_2"
-			(at 204.47 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
-			(at 204.47 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 204.47 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Net tie, 2 pins"
-			(at 204.47 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7d3b5640-f8c0-4a22-8d43-61590ccf064c")
-		)
-		(pin "2"
-			(uuid "4a375ba5-bf72-44a4-9fba-7146563fc224")
-		)
-		(instances
-			(project "spinor-r2.2"
-				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
-					(reference "NT6")
 					(unit 1)
 				)
 			)
@@ -27792,6 +28652,74 @@
 			(project "spinor-r2.2"
 				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
 					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 204.47 173.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fa0fef0e-78f5-41b7-ac06-6ba837bd6fa3")
+		(property "Reference" "NT9"
+			(at 204.47 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 204.47 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "hnlib:NetTie-2_SMD_Pad0.15mm"
+			(at 204.47 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 204.47 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 204.47 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "17a47e17-d250-44db-9882-c664a11cbff6")
+		)
+		(pin "2"
+			(uuid "be4301cc-1b91-46b6-abfa-2bf5ece7ef7f")
+		)
+		(instances
+			(project "spinor-r2.2"
+				(path "/19434253-5797-45fb-9c2f-1f32077574a7"
+					(reference "NT9")
 					(unit 1)
 				)
 			)

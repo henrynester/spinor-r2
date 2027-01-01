@@ -54,15 +54,6 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "WQFN40_RTA_TEX WQFN40_RTA_TEX-M WQFN40_RTA_TEX-L"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(symbol "DRV8353FS_0_1"
 			(pin input line
 				(at -27.94 25.4 0)
